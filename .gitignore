@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# live data: images, uploads, usage log
+data/
+
+node_modules/
+*.log
+
+# local Claude Code notes, specs and plans
+CLAUDE.md
+.claude/
+docs/superpowers/
